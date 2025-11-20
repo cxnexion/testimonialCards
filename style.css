@@ -1,0 +1,156 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+p {
+  line-height: 1.3;
+}
+
+.review {
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  margin-right: 10px;
+  font-size: 1.2rem;
+}
+
+.blackBubble {
+  margin-top: 0;
+  color: whitesmoke;
+  background-color: #282c34;
+  padding: 20px;
+  border-radius: 20px;
+  position: relative;
+}
+
+.blackBubbleTriangle:before {
+  position: absolute;
+  width: 0;
+  height: 0;
+  content: "";
+  border-width: 10px 10px 0;
+  border-color: #282c34 transparent;
+  border-style: solid;
+  bottom: -4%;
+  left: 12%;
+}
+
+.author {
+  display: flex;
+  justify-content: left;
+}
+
+.author img {
+  height: 100px;
+  width: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-left: 10px;
+  margin-right: 20px;
+}
+
+.authorName {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+
+.authorName h2 {
+  margin-top: 10%;
+  margin-bottom: 0;
+  font-weight: normal;
+  font-size: 1.3rem;
+}
+
+.authorName h3 {
+  margin-top: 10px;
+  font-weight: normal;
+  color: dimgray;
+  font-size: 1rem;
+}
+
+.blackBorder {
+  border: solid 2px #282c34;
+  padding: 0;
+  border-radius: 20px;
+}
+.blackBorder p {
+  margin-top: 0;
+  padding: 20px 20px 10px 20px;
+}
+.container {
+  display: flex;
+  width: auto;
+  margin-bottom: 20px;
+}
+.bigReview {
+  display: flex;
+  justify-content: left;
+  width: 724px;
+  flex-direction: row;
+  font-size: 1.2rem;
+}
+.bigReview img {
+  height: 250px;
+  width: 250px;
+  object-fit: cover;
+  border-radius: 20px;
+  margin-right: 15px;
+}
+.rating {
+  color: #edb62a;
+  font-size: 2rem;
+  margin: 0;
+}
+.bigReview h2 {
+  font-size: 1.6rem;
+  margin-top: 10px;
+}
+.bigReview h3 {
+  margin-bottom: 0;
+}
+.bigReview .blackBubble {
+  padding-bottom: 0;
+}
+.bigReview .authorName h3 {
+  font-size: 1.2rem;
+}
+.scroller{
+    width: 724px;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+}
+.scroller p{
+    font-size: 1.2rem;
+    width: 80%;
+    padding: 10px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+.pickReview img{
+    height: 75px;
+    width: 75px;
+    object-fit: cover;
+    border-radius: 50%;
+    padding: 5px;
+}
+.pickReview{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+    padding: 0 10px 10px 10px;
+}
+.transparent{
+    opacity: 0.5;
+    transform: scale(0.80);
+}
+.pickReview button{
+    border: none;
+    font-size: 2rem;
+    width: 50px;
+}
